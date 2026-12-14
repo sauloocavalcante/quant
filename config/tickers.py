@@ -1,4 +1,5 @@
 tickers_list = [
+    # núcleo defensivo / dividendos
     "ABCB4.SA",
     "ITUB4.SA",
     "TAEE4.SA",
@@ -13,12 +14,22 @@ tickers_list = [
     # "CPLE3.SA",
     # "EGIE3.SA",
     # "PMLL11.SA",
-    # "RADL3.SA",
     # "FIIB11.SA",
     # "HGLG11.SA",
     # "VISC11.SA",
     "SAPR11.SA",
     "WEGE3.SA",
     "PETR4.SA",
-    "VALE3.SA"
+    "VALE3.SA",
+    # satélite swing (mais voláteis)
+    "PRIO3.SA",
+    "RENT3.SA",
+    "LREN3.SA",
+    "B3SA3.SA",
+    "ASAI3.SA",
+    "RADL3.SA",
+    "RAIL3.SA",
+    "SUZB3.SA",
+    "GGBR4.SA",
+    "EMBR3.SA",
 ]
